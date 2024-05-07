@@ -173,22 +173,22 @@ width="90"><br />Git</td>
 ## Additional Project Artifacts
 
 ### **Product Personas**
-[Persona 1]() <br>
-[Persona 2]() <br>
-[Persona 3]()
+[Persona 1](https://github.com/omkargurav25199/EcoScan-Plant-Disease-Detection-System/blob/main/Sprint%201/Personas%201.pdf) <br>
+[Persona 2](https://github.com/omkargurav25199/EcoScan-Plant-Disease-Detection-System/blob/main/Sprint%201/Personas%202.pdf) <br>
+[Persona 3](https://github.com/omkargurav25199/EcoScan-Plant-Disease-Detection-System/blob/main/Sprint%201/Personas%203.pdf)
 
 ### User Stories
 Sprint 2
 
-[View User Stories Spreadsheet as PDF]() | [Download User Stories as Excel Workbook]()
+[View User Stories Spreadsheet as PDF](https://github.com/omkargurav25199/EcoScan-Plant-Disease-Detection-System/blob/main/Project%20Docs/User%20stories_sprint2.xlsx) | [Download User Stories as Excel Workbook](https://github.com/omkargurav25199/EcoScan-Plant-Disease-Detection-System/blob/main/Project%20Docs/User%20stories_sprint2.xlsx)
 
 Sprint 3
 
-[View User Stories Spreadsheet as PDF]() | [Download User Stories as Excel Workbook]()
+[View User Stories Spreadsheet as PDF](https://github.com/omkargurav25199/EcoScan-Plant-Disease-Detection-System/blob/main/Project%20Docs/User%20stories_sprint3.pdf) | [Download User Stories as Excel Workbook](https://github.com/omkargurav25199/EcoScan-Plant-Disease-Detection-System/blob/main/Project%20Docs/User%20stories_sprint3.xlsx)
 
 Sprint 4
 
-[View User Stories Spreadsheet as PDF]() | [Download User Stories as Excel Workbook]()
+[View User Stories Spreadsheet as PDF](https://github.com/omkargurav25199/EcoScan-Plant-Disease-Detection-System/blob/main/Project%20Docs/User%20stories-sprint4.pdf) | [Download User Stories as Excel Workbook](https://github.com/omkargurav25199/EcoScan-Plant-Disease-Detection-System/blob/main/Project%20Docs/User%20stories_sprint4.xlsx)
 
 ### Acceptance Criteria
 Sprint 2
@@ -197,11 +197,11 @@ Sprint 2
 
 Sprint 3
 
-[View Acceptance Criteria as PDF]() | [Download Acceptance Criteria as Excel Workbook]()
+[View Acceptance Criteria as PDF](https://github.com/omkargurav25199/EcoScan-Plant-Disease-Detection-System/blob/main/Project%20Docs/Acceptance%20Criteria%20Sprint%203.pdf) | [Download Acceptance Criteria as Excel Workbook](https://github.com/omkargurav25199/EcoScan-Plant-Disease-Detection-System/blob/main/Project%20Docs/Acceptance%20Criteria%20Sprint%203.xlsx)
 
 Sprint 4
 
-[View Acceptance Criteria as PDF]() | [Download Acceptance Criteria as Excel Workbook]()
+[View Acceptance Criteria as PDF](https://github.com/omkargurav25199/EcoScan-Plant-Disease-Detection-System/blob/main/Project%20Docs/Acceptance%20Criteria%20Sprint%204.pdf) | [Download Acceptance Criteria as Excel Workbook](https://github.com/omkargurav25199/EcoScan-Plant-Disease-Detection-System/blob/main/Project%20Docs/Acceptance%20Criteria%20Sprint%204.xlsx)
 
 
 
@@ -221,5 +221,5 @@ Sprint 4
 
 
 ### UX Designs 
- [Figma Design Initial]() <br>
- [Figma Design Login]() <br>
+ [Figma Design Initial](https://github.com/omkargurav25199/EcoScan-Plant-Disease-Detection-System/blob/main/Project%20Docs/UXDesign1.png) <br>
+ [Figma Design Login](https://github.com/omkargurav25199/EcoScan-Plant-Disease-Detection-System/blob/main/Project%20Docs/UXDesign2.png) <br>
