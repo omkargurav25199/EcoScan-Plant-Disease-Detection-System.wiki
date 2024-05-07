@@ -128,35 +128,98 @@ width="90"><br />Git</td>
 <br />2d. [Source Code for FrontEnd](https://github.com/htmw/2024S-AlgoAvengers/tree/main/ECOSCAN)
 
 
+### Sprint-3
+[3. Watch Deliverable 3 presentation video](https://youtu.be/LhEzNYMa-WI?si=69N8GGIyzEAMUZL0 ) | [Click here to download mp4 file](https://github.com/omkargurav25199/EcoScan-Plant-Disease-Detection-System/blob/main/Sprint%203/EcoScan%20Sprint%203%20Presentation.mp4)
+<br />3a. [View Deliverable 3 Presentation Slides as PDF](https://github.com/omkargurav25199/EcoScan-Plant-Disease-Detection-System/blob/main/Sprint%203/EcoScan_Sprint_3%20PPT.pdf)
+<br />3b. [View Deliverable 3 Presentation slides as power point](https://github.com/omkargurav25199/EcoScan-Plant-Disease-Detection-System/blob/main/Sprint%203/EcoScan_Sprint_3.pptx)
+<br />3c. [Watch Demo]( https://youtu.be/4uYhFT_HTU4) | [Click here to download mp4 file](https://github.com/omkargurav25199/EcoScan-Plant-Disease-Detection-System/blob/main/Sprint%203/demo-Sprint3.mp4)
+<br />3d. [Source Code for FrontEnd](https://github.com/omkargurav25199/EcoScan-Plant-Disease-Detection-System/tree/main/Code) 
+<br />3e. [Source code for Backend](https://github.com/omkargurav25199/EcoScan-Plant-Disease-Detection-System/tree/main/Code)
+
+### Sprint-4
+[4. Watch Deliverable 4 presentation video](https://www.youtube.com/watch?v=MZSBojcc4x4&ab_channel=omkargurav) | [Click here to download mp4 file](https://drive.google.com/file/d/11hgA1fRE-tRbSPbV8Mheunc2EG5TQWNN/view?usp=sharing)
+<br />4a. [View Deliverable 4 Presentation Slides as PDF](https://github.com/omkargurav25199/EcoScan-Plant-Disease-Detection-System/blob/main/Sprint%204/EcoScan_Sprint_4_Final.pdf)
+<br />4b. [View Deliverable 4 Presentation slides as power point](https://github.com/omkargurav25199/EcoScan-Plant-Disease-Detection-System/blob/main/Sprint%204/EcoScan_Sprint_4_Final.pptx)
+<br />4c. [Watch Demo](https://youtu.be/JHux9wG7uYs) | [Click here to download mp4 file](https://github.com/omkargurav25199/EcoScan-Plant-Disease-Detection-System/blob/main/Sprint%204/Sprint%204%20Demo_.mp4)
+<br />4d. [Source Code for FrontEnd](https://github.com/omkargurav25199/EcoScan-Plant-Disease-Detection-System/tree/main/Code) 
+<br />4e. [Source code for Backend](https://github.com/omkargurav25199/EcoScan-Plant-Disease-Detection-System/tree/main/Code)
+
 ## Retrospectives
 [1. Retrospective youtube Video Sprint 01](https://youtu.be/HP8TA83ikds)
-<br />[2. Retrospective youtube Video Sprint 02](https://youtu.be/T3jQbs4CT5g?si=WecHiAYzww_JjCO6) | [Click here to download mp4 file](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Sprint%202/Retrospective%20Sprint%202%20Team%20AlgoAvengers.mp4)
+<br />[2. Retrospective youtube Video Sprint 02](https://youtu.be/T3jQbs4CT5g?si=WecHiAYzww_JjCO6) | [Click here to download mp4 file](https://github.com/omkargurav25199/EcoScan-Plant-Disease-Detection-System/blob/main/Sprint%202/Retrospective%20Sprint%202%20Team%20AlgoAvengers.mp4) <br />
+[3. Retrospective youtube Video Sprint 03](https://youtu.be/TG26q6Aq0Co?si=sg7SSwon3hskAiEZ) | [Click here to download mp4 file](https://github.com/omkargurav25199/EcoScan-Plant-Disease-Detection-System/blob/main/Sprint%203/Retrospective%20Sprint%203%20EcoScan.mp4)<br />
+[4. Retrospective youtube Video Sprint 04](https://youtu.be/tjOPU0gw_Gs) | [Click here to download mp4 file](https://github.com/omkargurav25199/EcoScan-Plant-Disease-Detection-System/blob/main/Sprint%204/Retrospective%20Sprint4%20EcoScan.mp4)<br />
+
+## Sprint Planning 
+[Watch Sprint 4 Planning Ceremony](https://youtu.be/7qIHgdS8W3g) | [Click here to download mp4 file](https://github.com/omkargurav25199/EcoScan-Plant-Disease-Detection-System/blob/main/Sprint%204/Sprint%204%20Planning%20Ceremony.mp4)
 
 ## Team working Agreement
-[Team Working Agreement as PDF](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Sprint%201/Team_Agreement_final.pdf) | [Team Working Agreement as Word Document](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Sprint%201/Team_Agreement_final.docx)
+[Team Working Agreement as PDF](https://github.com/omkargurav25199/EcoScan-Plant-Disease-Detection-System/blob/main/Sprint%201/Team_Agreement_final.pdf) | [Team Working Agreement as Word Document](https://github.com/omkargurav25199/EcoScan-Plant-Disease-Detection-System/blob/main/Sprint%201/Team_Agreement_final.pdf)
 
 ***
 ## **Diagrams**
-[Conceptual Diagram](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Diagrams/Conceptual%20diagram.jpg) <br>
-[Sequence Diagram](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Diagrams/EcoScan%20Sequence%20diagram.png) <br>
+[Conceptual Diagram](https://github.com/omkargurav25199/EcoScan-Plant-Disease-Detection-System/blob/main/Diagrams/Conceptual%20diagram.jpg) <br>
+[Sequence Diagram](https://github.com/omkargurav25199/EcoScan-Plant-Disease-Detection-System/blob/main/Diagrams/EcoScan%20Sequence%20diagram.png) <br>
+[ERD Diagram](https://github.com/omkargurav25199/EcoScan-Plant-Disease-Detection-System/blob/main/Diagrams/ERD_EcoScan.png) <br>
+[State Diagram](https://github.com/omkargurav25199/EcoScan-Plant-Disease-Detection-System/blob/main/Diagrams/State_diagram_EcoScan.png) <br>
+[Class Diagram](https://github.com/omkargurav25199/EcoScan-Plant-Disease-Detection-System/blob/main/Diagrams/Class_Diagram_EcoScan.png) 
 
-### **Burn Down Chart**
-[Burndown Chart](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Diagrams/Burn%20Down%20chart%20for%20Sprint%202.jpg) <br>
+### **Burn Down Charts and Tasks Completed**
+[Burndown Chart for Sprint2](https://github.com/omkargurav25199/EcoScan-Plant-Disease-Detection-System/blob/main/Diagrams/Burn%20Down%20chart%20for%20Sprint%202.jpg) <br>
+[Burndown Chart for Sprint3](https://github.com/omkargurav25199/EcoScan-Plant-Disease-Detection-System/blob/main/Diagrams/Burndown_Sprint3.jpg)  <br>
+[Burndown Chart for Sprint4](https://github.com/omkargurav25199/EcoScan-Plant-Disease-Detection-System/blob/main/Diagrams/Burndownchart%20Sprint%204.jpg)  <br>
+[Average Burndown Chart](https://github.com/omkargurav25199/EcoScan-Plant-Disease-Detection-System/blob/main/Diagrams/Average%20Burndown%20chart.jpg) <br>
 
 ## Additional Project Artifacts
 
 ### **Product Personas**
-[Persona 1](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Sprint%201/Personas%201.pdf) <br>
-[Persona 2](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Sprint%201/Personas%202.pdf) <br>
-[Persona 3](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Sprint%201/Personas%203.pdf)
+[Persona 1]() <br>
+[Persona 2]() <br>
+[Persona 3]()
 
 ### User Stories
+Sprint 2
 
-[View User Stories Spreadsheet as PDF](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Project%20Docs/user%20stories.pdf) | [Download User Stories as Excel Workbook](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Project%20Docs/User%20stories.xlsx)
+[View User Stories Spreadsheet as PDF]() | [Download User Stories as Excel Workbook]()
+
+Sprint 3
+
+[View User Stories Spreadsheet as PDF]() | [Download User Stories as Excel Workbook]()
+
+Sprint 4
+
+[View User Stories Spreadsheet as PDF]() | [Download User Stories as Excel Workbook]()
 
 ### Acceptance Criteria
-[View Acceptance Criteria as PDF](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Project%20Docs/acceptance_criteria.pdf) | [Download Acceptance Criteria as Excel Workbook](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Project%20Docs/acceptance_criteria.xlsx)
+Sprint 2
+
+[View Acceptance Criteria as PDF]() | [Download Acceptance Criteria as Excel Workbook]()
+
+Sprint 3
+
+[View Acceptance Criteria as PDF]() | [Download Acceptance Criteria as Excel Workbook]()
+
+Sprint 4
+
+[View Acceptance Criteria as PDF]() | [Download Acceptance Criteria as Excel Workbook]()
+
+
 
 ### Application Test Cases
- [Test Cases as pdf](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Project%20Docs/Test%20Cases%20(2).pdf) | [Download Application Test Cases as Excel Workbook](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Project%20Docs/Test%20Cases%20for%20ECOSCAN%20(2).xlsx)
 
+Sprint 2
+
+ [Test Cases as pdf]() | [Download Application Test Cases as Excel Workbook]()
+
+Sprint 3
+
+ [Test Cases as pdf]() | [Download Application Test Cases as Excel Workbook]()
+
+Sprint 4
+
+ [Test Cases as pdf]() | [Download Application Test Cases as Excel Workbook]()
+
+
+### UX Designs 
+ [Figma Design Initial]() <br>
+ [Figma Design Login]() <br>
