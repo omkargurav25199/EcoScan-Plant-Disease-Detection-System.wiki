@@ -193,7 +193,7 @@ Sprint 4
 ### Acceptance Criteria
 Sprint 2
 
-[View Acceptance Criteria as PDF]() | [Download Acceptance Criteria as Excel Workbook]()
+[View Acceptance Criteria as PDF](https://github.com/omkargurav25199/EcoScan-Plant-Disease-Detection-System/blob/main/Project%20Docs/acceptance_criteria.pdf) | [Download Acceptance Criteria as Excel Workbook](https://github.com/omkargurav25199/EcoScan-Plant-Disease-Detection-System/blob/main/Project%20Docs/acceptance_criteria.xlsx)
 
 Sprint 3
 
@@ -209,15 +209,15 @@ Sprint 4
 
 Sprint 2
 
- [Test Cases as pdf]() | [Download Application Test Cases as Excel Workbook]()
+ [Test Cases as pdf](https://github.com/omkargurav25199/EcoScan-Plant-Disease-Detection-System/blob/main/Project%20Docs/Test%20Cases%20(2).pdf) | [Download Application Test Cases as Excel Workbook](https://github.com/omkargurav25199/EcoScan-Plant-Disease-Detection-System/blob/main/Project%20Docs/Test%20Cases%20for%20ECOSCAN%20(2).xlsx)
 
 Sprint 3
 
- [Test Cases as pdf]() | [Download Application Test Cases as Excel Workbook]()
+ [Test Cases as pdf](https://github.com/omkargurav25199/EcoScan-Plant-Disease-Detection-System/blob/main/Project%20Docs/Test%20Cases%20Sprint3.pdf) | [Download Application Test Cases as Excel Workbook](https://github.com/omkargurav25199/EcoScan-Plant-Disease-Detection-System/blob/main/Project%20Docs/Test%20Cases%20for%20ECOSCAN%20(3).xlsx)
 
 Sprint 4
 
- [Test Cases as pdf]() | [Download Application Test Cases as Excel Workbook]()
+ [Test Cases as pdf](https://github.com/omkargurav25199/EcoScan-Plant-Disease-Detection-System/blob/main/Project%20Docs/TEST%20CASES%20FOR%20ECOSCAN-Sprint-04.pdf) | [Download Application Test Cases as Excel Workbook](https://github.com/omkargurav25199/EcoScan-Plant-Disease-Detection-System/blob/main/Project%20Docs/TEST%20CASES%20ECOSCAN-Sprint-04.xlsx)
 
 
 ### UX Designs 
